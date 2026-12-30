@@ -1,0 +1,14 @@
+[
+  {
+    "id": "shallow_slate",
+    "name": "Shallow Slate",
+    "palette_accent": "#5b6b7c",
+    "ambient_darkness": 0.65
+  },
+  {
+    "id": "rust_foundry",
+    "name": "Rust Foundry",
+    "palette_accent": "#8c4a27",
+    "ambient_darkness": 0.75
+  }
+]

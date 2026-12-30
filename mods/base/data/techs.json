@@ -1,0 +1,16 @@
+[
+  {
+    "id": "basic_conveyors",
+    "name": "Basic Conveyors",
+    "tier": 1,
+    "prereq_ids": [],
+    "cost": {
+      "iron_plate": 10
+    },
+    "unlocks": {
+      "machines": [
+        "belt_t1"
+      ]
+    }
+  }
+]

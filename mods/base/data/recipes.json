@@ -1,0 +1,57 @@
+[
+  {
+    "id": "cave_marker_craft",
+    "station": "inventory",
+    "inputs": [
+      {
+        "item": "stone",
+        "count": 2
+      }
+    ],
+    "outputs": [
+      {
+        "item": "cave_marker",
+        "count": 1
+      }
+    ],
+    "craft_time_sec": 0.5
+  },
+  {
+    "id": "smelt_iron_plate",
+    "station": "smelter_t1",
+    "inputs": [
+      {
+        "item": "iron_ore",
+        "count": 1
+      },
+      {
+        "item": "coal",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "iron_plate",
+        "count": 1
+      }
+    ],
+    "craft_time_sec": 2.0
+  },
+  {
+    "id": "belt_t1_craft",
+    "station": "inventory",
+    "inputs": [
+      {
+        "item": "iron_plate",
+        "count": 1
+      }
+    ],
+    "outputs": [
+      {
+        "item": "belt_t1",
+        "count": 2
+      }
+    ],
+    "craft_time_sec": 1.0
+  }
+]

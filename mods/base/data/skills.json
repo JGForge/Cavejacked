@@ -1,0 +1,12 @@
+[
+  {
+    "id": "dodge_roll",
+    "name": "Dodge Roll",
+    "point_cost": 1,
+    "max_rank": 5,
+    "tags": [
+      "dodge",
+      "mobility"
+    ]
+  }
+]

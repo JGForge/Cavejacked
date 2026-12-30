@@ -1,0 +1,13 @@
+[
+  {
+    "id": "slag_warden",
+    "name": "Slag Warden",
+    "tier": 1,
+    "max_hp": 450,
+    "intro_duration_sec": 2.2,
+    "crystal_drops": [
+      "crystal_shard",
+      "crystal_core"
+    ]
+  }
+]

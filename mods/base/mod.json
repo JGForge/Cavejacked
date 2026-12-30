@@ -1,0 +1,9 @@
+{
+  "id": "base",
+  "name": "Cavejacked Base Content",
+  "version": "0.1.0",
+  "author": "Cavejacked Team",
+  "load_order": 0,
+  "enabled": true,
+  "dependencies": []
+}

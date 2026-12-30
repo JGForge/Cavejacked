@@ -1,0 +1,53 @@
+[
+  {
+    "id": "iron_pickaxe",
+    "name": "Iron Pickaxe",
+    "stack_max": 1,
+    "category": "tool",
+    "tool_type": "pickaxe",
+    "mining_speed": 1.0,
+    "tier": 1
+  },
+  {
+    "id": "stone",
+    "name": "Stone",
+    "stack_max": 99,
+    "category": "ore"
+  },
+  {
+    "id": "iron_ore",
+    "name": "Iron Ore",
+    "stack_max": 99,
+    "category": "ore"
+  },
+  {
+    "id": "iron_plate",
+    "name": "Iron Plate",
+    "stack_max": 99,
+    "category": "plate"
+  },
+  {
+    "id": "coal",
+    "name": "Coal",
+    "stack_max": 99,
+    "category": "fuel"
+  },
+  {
+    "id": "cave_marker",
+    "name": "Cave Marker",
+    "stack_max": 99,
+    "category": "marker"
+  },
+  {
+    "id": "compass",
+    "name": "Depth Compass",
+    "stack_max": 1,
+    "category": "compass"
+  },
+  {
+    "id": "belt_t1",
+    "name": "Basic Conveyor Belt",
+    "stack_max": 99,
+    "category": "machine"
+  }
+]

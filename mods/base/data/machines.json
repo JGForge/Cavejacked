@@ -1,0 +1,25 @@
+[
+  {
+    "id": "belt_t1",
+    "name": "Basic Conveyor Belt",
+    "category": "belt",
+    "speed": 2.0,
+    "power_demand": 0.0
+  },
+  {
+    "id": "drill_t1",
+    "name": "Hand-Fed Drill",
+    "category": "miner",
+    "craft_time_sec": 1.5,
+    "power_demand": 5.0
+  },
+  {
+    "id": "smelter_t1",
+    "name": "Stone Smelter",
+    "category": "crafter",
+    "recipes": [
+      "smelt_iron"
+    ],
+    "power_demand": 10.0
+  }
+]

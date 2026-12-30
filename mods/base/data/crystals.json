@@ -1,0 +1,14 @@
+[
+  {
+    "id": "crystal_shard",
+    "name": "Dim Crystal Shard",
+    "rarity": "common",
+    "skill_points": 1
+  },
+  {
+    "id": "crystal_core",
+    "name": "Core Resonance Crystal",
+    "rarity": "boss",
+    "skill_points": 3
+  }
+]
